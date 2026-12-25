@@ -18,7 +18,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '緒論與數學概念',
     titleEn: 'Introduction and Mathematical Concepts',
     description: '建立 SI 單位換算、因次分析、三角函數與向量分解及加減法等物理建模必備的基礎工具。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 61,
+    interactiveCount: 8,
+    totalProgressUnits: 17
   },
   {
     number: 2,
