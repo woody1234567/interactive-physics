@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { BOLTZMANN_K, avgTranslationalKE, formatSci, meanSquaredSpeed, squaredMeanSpeed } from '~/utils/ch14Phys'
+import { avgTranslationalKE, formatSci, meanSquaredSpeed, squaredMeanSpeed, BOLTZMANN_K as CH14_KB } from '~/utils/ch14Phys'
+
+const kBoltzmannText = CH14_KB.toExponential(2)
 
 const emit = defineEmits<{ (e: 'complete'): void }>()
 
@@ -145,7 +147,7 @@ function resetDefaults() {
         <div class="rounded-xl bg-slate-50 p-3 border border-slate-200 dark:bg-slate-800/60 dark:border-slate-700 text-xs leading-relaxed">
           <div>數學提醒：對於速率 {3, 7, 9} m/s</div>
           <div class="font-mono mt-1">v²̄ = {{ sampleMs.toFixed(1) }} &gt; (v̄)² = {{ sampleSm.toFixed(1) }}</div>
-          <div class="text-slate-500 mt-1">k = {{ BOLTZMANN_K.toExponential(2) }} J/K</div>
+          <div class="text-slate-500 mt-1">k = {{ kBoltzmannText }} J/K</div>
         </div>
       </div>
     </div>
