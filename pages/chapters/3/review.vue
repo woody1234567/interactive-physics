@@ -104,13 +104,13 @@ useHead({
         返回 Chapter 3 目錄
       </UButton>
       <UButton
-        to="/"
+        to="/chapters/4"
         color="primary"
         variant="solid"
         size="sm"
-        trailing-icon="i-lucide-home"
+        trailing-icon="i-lucide-arrow-right"
       >
-        返回全書章節目錄
+        前往 Chapter 4：力與牛頓運動定律
       </UButton>
     </nav>
   </div>
