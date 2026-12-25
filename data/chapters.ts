@@ -29,7 +29,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '一維運動學',
     titleEn: 'Kinematics in One Dimension',
     description: '透過位移、速度、加速度與 x–t／v–t 圖形分析等加速運動與自由落體現象。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 51,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 3,
@@ -61,7 +64,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '功與能量',
     titleEn: 'Work and Energy',
     description: '從功與動能定理出發，透過保守力、位能曲線、力學能守恆與功率分析各種系統的轉換效率。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 50,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 7,
@@ -69,7 +75,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '衝量與動量',
     titleEn: 'Impulse and Momentum',
     description: '模擬衝量–動量定理、一維與二維彈性／非彈性碰撞、爆炸反衝與質心運動軌跡。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 50,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
 
   // Part II: Rotation & Oscillations (Ch 8–10)
