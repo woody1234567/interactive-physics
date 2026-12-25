@@ -1,0 +1,76 @@
+import type { ChapterConceptMap } from './data/chapterConcepts/types'
+
+// Register completed chapters here to automatically prerender all concept & review routes:
+// import { CH01_CONCEPT_MAP } from './data/chapterConcepts/ch01'
+const refactoredConceptMaps: ChapterConceptMap[] = []
+
+const refactoredPrerenderRoutes = refactoredConceptMaps.flatMap((map) => [
+  `/chapters/${map.chapterNumber}`,
+  ...map.concepts.flatMap((c) => [
+    `/chapters/${map.chapterNumber}/${c.slug}`,
+    `/chapters/${map.chapterNumber}/${c.slug}/practice`
+  ]),
+  `/chapters/${map.chapterNumber}/review`
+])
+
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  compatibilityDate: '2025-01-01',
+  devtools: { enabled: true },
+  $development: {
+    experimental: {
+      // Avoid the #app-manifest pre-transform error during Vite dev startup.
+      // Keep the production manifest enabled for prerendered pages.
+      appManifest: false
+    }
+  },
+  modules: ['@nuxt/ui'],
+  css: ['~/assets/css/main.css'],
+  colorMode: {
+    preference: 'system',
+    fallback: 'light'
+  },
+  icon: {
+    clientBundle: {
+      scan: true
+    }
+  },
+  app: {
+    head: {
+      title: '互動式普通物理 | Interactive General Physics',
+      htmlAttrs: {
+        lang: 'zh-Hant'
+      },
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+          name: 'description',
+          content: '互動式普通物理教學平台，透過動態力學與電磁模擬、即時物理曲線圖表與互動計算，深入理解從運動學到近代物理的 32 章核心原理。'
+        }
+      ]
+    }
+  },
+  nitro: {
+    prerender: {
+      routes: [
+        '/',
+        ...refactoredPrerenderRoutes
+      ]
+    },
+    rollupConfig: {
+      plugins: [
+        {
+          name: 'fix-nitro-windows-import-meta-url',
+          generateBundle(_options: unknown, bundle: Record<string, { type: string; code?: string }>) {
+            for (const chunk of Object.values(bundle)) {
+              if (chunk.type === 'chunk' && typeof chunk.code === 'string' && chunk.code.includes('url:"file:///_entry.js"')) {
+                chunk.code = chunk.code.replaceAll('url:"file:///_entry.js"', 'url:import.meta.url')
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+})
