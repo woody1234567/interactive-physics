@@ -113,7 +113,7 @@ function resetDefaults() {
           <USlider v-model="tempK" :min="100" :max="1200" :step="10" color="warning" @update:model-value="emit('complete')" />
         </label>
 
-        <div class="grid grid-cols-3 gap-2 text-center text-xs">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-xs">
           <div class="rounded-lg bg-slate-50 p-2.5 border border-slate-200 dark:bg-slate-800/60 dark:border-slate-700">
             <div class="text-slate-500">v_p</div>
             <div class="font-bold font-mono text-amber-700 dark:text-amber-300">{{ vp.toFixed(0) }}</div>

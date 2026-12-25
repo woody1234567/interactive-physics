@@ -92,7 +92,7 @@ function resetDefaults() {
           <div>溫度：<strong class="font-mono">{{ state.tempC.toFixed(1) }} °C</strong></div>
         </div>
 
-        <div class="grid grid-cols-3 gap-2 text-center text-xs">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-xs">
           <div class="rounded-lg bg-slate-50 p-2 border border-slate-200 dark:bg-slate-800/60 dark:border-slate-700">
             <div class="text-slate-500">冰</div>
             <div class="font-bold font-mono">{{ (state.iceFrac * 100).toFixed(0) }}%</div>
