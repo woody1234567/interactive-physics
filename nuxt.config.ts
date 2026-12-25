@@ -1,15 +1,19 @@
 import type { ChapterConceptMap } from './data/chapterConcepts/types'
 import { CH01_CONCEPT_MAP } from './data/chapterConcepts/ch01'
 import { CH02_CONCEPT_MAP } from './data/chapterConcepts/ch02'
+import { CH03_CONCEPT_MAP } from './data/chapterConcepts/ch03'
 import { CH06_CONCEPT_MAP } from './data/chapterConcepts/ch06'
 import { CH07_CONCEPT_MAP } from './data/chapterConcepts/ch07'
+import { CH16_CONCEPT_MAP } from './data/chapterConcepts/ch16'
 
 // Register completed chapters here to automatically prerender all concept & review routes:
 const refactoredConceptMaps: ChapterConceptMap[] = [
   CH01_CONCEPT_MAP,
   CH02_CONCEPT_MAP,
+  CH03_CONCEPT_MAP,
   CH06_CONCEPT_MAP,
-  CH07_CONCEPT_MAP
+  CH07_CONCEPT_MAP,
+  CH16_CONCEPT_MAP
 ]
 
 const refactoredPrerenderRoutes = refactoredConceptMaps.flatMap((map) => [
