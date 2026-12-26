@@ -40,7 +40,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '二維運動學',
     titleEn: 'Kinematics in Two Dimensions',
     description: '把平面運動拆解為正交分量，模擬拋體軌跡、最高點、射程與相對速度參考座標系。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 43,
+    interactiveCount: 6,
+    totalProgressUnits: 13
   },
   {
     number: 4,
@@ -48,7 +51,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '力與牛頓運動定律',
     titleEn: "Forces and Newton's Laws of Motion",
     description: '運用自由體圖拆解重力、正向力、張力與摩擦力，深入理解慣性、F = ma 與作用反作用力。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 70,
+    interactiveCount: 10,
+    totalProgressUnits: 21
   },
   {
     number: 5,
@@ -56,7 +62,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '等速圓周運動動力學',
     titleEn: 'Dynamics of Uniform Circular Motion',
     description: '解析向心加速度與向心力來源、傾斜彎道設計、人造衛星軌道運動與視重變化。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 50,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 6,
@@ -88,7 +97,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '轉動運動學',
     titleEn: 'Rotational Kinematics',
     description: '掌握角位移、角速度、角加速度、切線與向心加速度關聯、滾動運動與右手定則方向判斷。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 44,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 9,
@@ -96,7 +108,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '轉動動力學',
     titleEn: 'Rotational Dynamics',
     description: '探討力矩與剛體平衡、重心位置、轉動慣量、轉動功與動能，以及角動量守恆的精彩應用。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 46,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 10,
@@ -104,7 +119,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '簡諧運動與彈性',
     titleEn: 'Simple Harmonic Motion and Elasticity',
     description: '從虎克定律與彈簧能量守恆進入單擺、阻尼與受迫共振，並認識應力、應變與彈性模數。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 48,
+    interactiveCount: 8,
+    totalProgressUnits: 17
   },
 
   // Part III: Fluids & Thermodynamics (Ch 11–15)
@@ -114,7 +132,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '流體力學',
     titleEn: 'Fluids',
     description: '分析靜水壓力與深度關係、帕斯卡原理、阿基米德浮力、連續方程式、白努力定理與黏性流動。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 66,
+    interactiveCount: 9,
+    totalProgressUnits: 19
   },
   {
     number: 12,
@@ -122,7 +143,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '溫度與熱',
     titleEn: 'Temperature and Heat',
     description: '探索溫標與絕對零度、線膨脹與體膨脹、比熱與熱量計算、相變潛熱、相平衡與濕度。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 61,
+    interactiveCount: 9,
+    totalProgressUnits: 19
   },
   {
     number: 13,
@@ -130,7 +154,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '熱的傳遞',
     titleEn: 'The Transfer of Heat',
     description: '比較對流、熱傳導與熱輻射三大熱傳機制，並模擬隔熱材料與黑體輻射功率變化。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 40,
+    interactiveCount: 6,
+    totalProgressUnits: 13
   },
   {
     number: 14,
@@ -138,7 +165,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '理想氣體定律與動力論',
     titleEn: 'The Ideal Gas Law and Kinetic Theory',
     description: '連結莫耳數與理想氣體狀態方程，透過氣體動力論推導微觀速率分布與擴散現象。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 47,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
   {
     number: 15,
@@ -146,7 +176,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '熱力學',
     titleEn: 'Thermodynamics',
     description: '操作四大熱力學過程 P–V 圖、第一與第二定律、卡諾熱機、冷氣熱泵以及熵與第三定律。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 61,
+    interactiveCount: 9,
+    totalProgressUnits: 19
   },
 
   // Part IV: Waves & Sound (Ch 16–17)
@@ -156,7 +189,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '波動與聲音',
     titleEn: 'Waves and Sound',
     description: '辨識橫波與縱波、弦波速度、波函數、聲強與分貝尺度、都卜勒效應與人耳頻率響應。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 56,
+    interactiveCount: 8,
+    totalProgressUnits: 17
   },
   {
     number: 17,
@@ -164,7 +200,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '線性疊加原理與干涉現象',
     titleEn: 'The Principle of Linear Superposition and Interference Phenomena',
     description: '即時模擬波的疊加、雙波源干涉、繞射、拍頻、橫波與管柱縱波駐波及泛音頻譜。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 45,
+    interactiveCount: 7,
+    totalProgressUnits: 15
   },
 
   // Part V: Electromagnetism & Circuits (Ch 18–23)
@@ -174,7 +213,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '電力與電場',
     titleEn: 'Electric Forces and Electric Fields',
     description: '探索電荷量子化、感應起電、庫侖定律、點電荷電場疊加、電力線、導體內部電場與高斯定律。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 51,
+    interactiveCount: 8,
+    totalProgressUnits: 17
   },
   {
     number: 19,
@@ -182,7 +224,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '電位能與電位',
     titleEn: 'Electric Potential Energy and the Electric Potential',
     description: '透過重力類比建立電位能與電壓直覺，繪製等位面、分析電容器儲能與生醫電位應用。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 39,
+    interactiveCount: 6,
+    totalProgressUnits: 13
   },
   {
     number: 20,
@@ -190,7 +235,10 @@ export const CHAPTERS: ChapterMeta[] = [
     titleZh: '電路學',
     titleEn: 'Electric Circuits',
     description: '互動演練歐姆定律、電阻率、電功率、串並聯分析、克希荷夫定律、電表設計與 RC 充放電。',
-    status: 'coming-soon'
+    status: 'available',
+    estimatedMinutes: 67,
+    interactiveCount: 10,
+    totalProgressUnits: 21
   },
   {
     number: 21,
